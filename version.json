@@ -1,7 +1,7 @@
 {
-  "versionCode": 189,
-  "versionName": "1.6.39",
-  "apkUrl": "https://github.com/bangholam/HoBang-Release/releases/latest/download/HoBang.apk",
-  "notes": "Merge pull request #11 from bangholam/publish-to-hobang-release ",
-  "updatedAt": "2026-12-24 10:53 UTC"
+  "versionCode": 191,
+  "versionName": "1.6.41",
+  "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
+  "notes": "Merge pull request #13 from bangholam/chore/update-release-repo-url ",
+  "updatedAt": "2026-12-24 16:44 UTC"
 }
