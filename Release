@@ -1,0 +1,33 @@
+Origin: HoBang CarPlay
+Label: HoBang CarPlay
+Suite: stable
+Version: 1.6.66
+Codename: ios
+Date: Thu, 24 Dec 2026 10:55:40 GMT
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: HoBang CarPlay Split-Screen Official Sileo Repo
+MD5Sum:
+ 43b1d76f5ac500d95e8f8aabd181834b             1859 Packages
+ 2fb8dfe94652e789b1f11b605ddc740a              923 Packages.bz2
+ 2f1336d468273d4f9d90b2414983a35d              745 Packages.gz
+ a377e8a40e6b384643e90cba723c3a21              808 Packages.xz
+ b90ec440d8f49b9cec1d55b8f004d1c3              742 Packages.zst
+SHA1:
+ 3316ca1211050c293594ce0d5c18bb930541b03c             1859 Packages
+ 59015ecabf51c84962e6e08bcc91b794867a195e              923 Packages.bz2
+ fcc9c7bbdb82bb8566ad0be562cf9136ed0b3fa8              745 Packages.gz
+ 71a006c3f267c5d6e64c73a3fdcbb4ecdfe02b13              808 Packages.xz
+ e8ed30c27217c463ae94b04aac2dea1e950db908              742 Packages.zst
+SHA256:
+ b995220dd3db5be51e58d480f8894c5c6b70ab28a194d5686a18f7fc63d3a9c0             1859 Packages
+ 2b43c107bd6600f4ea0a81b53549b829b169b7f22b6c55bef8030f1dd60a75be              923 Packages.bz2
+ 02d998ff714183795f88d77c43b611cc23c89d4cfa8a275cb6eada7321f73146              745 Packages.gz
+ 0153da02b5e27660e701a8932a5392c63a546bd277824430e515fea7809b5c79              808 Packages.xz
+ 11c25fd01d111ca6bcbb0521f51d581c5a40d094cf6651c85ebccb4baff1bcd8              742 Packages.zst
+SHA512:
+ 8375d77d56c3e22b885eac1a0cbea9c8defb51b3343813485d592ed0802fecdaa32b9cc03ade4c25185b216ad3f7fe62267cb47486b47abae09a49c335748a05             1859 Packages
+ c53028fff12cd2dc904453cde0b3b8fba079e603f144c054144246ad269cd614b0f4509a9285453def4e713e619f29c95c60b2223783febf8325832481499b66              923 Packages.bz2
+ a10ede1778d78bf8019748908c1085626eef9af039054b12ddc16531ef53850c035797466a871048b990cf3cb02453b3100668110d041cc089e5ead6d2782f72              745 Packages.gz
+ 2f2d76fa3e0f574c4f7819b9281ea6cfe62a981d856fc1299aeb06876697510ac0e627a185d7d722adc804bb9b913456d20058b0e198ad7562e22a30cabe2d78              808 Packages.xz
+ 0d0b8a9052cfd3a3d707b5c54037f6f0b802ff8b44675d1c1994bdd168dcbeee1fb440e57194b25373f6271182043986cbe9693cccc08b7c85d936727313da39              742 Packages.zst
