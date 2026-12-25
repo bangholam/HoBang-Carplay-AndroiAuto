@@ -1,7 +1,7 @@
 {
-  "versionCode": 194,
-  "versionName": "1.6.44",
+  "versionCode": 196,
+  "versionName": "1.6.46",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "Merge pull request #14 from bangholam/feat/screen-shrink-safe-viewport ",
-  "updatedAt": "2026-12-25 08:32 UTC"
+  "notes": "Merge pull request #19 from bangholam/fix/audit-ios-android-compat ",
+  "updatedAt": "2026-12-25 15:46 UTC"
 }
