@@ -1,16 +1,16 @@
 Package: com.hobang.carplay
-Version: 1.6.83
+Version: 1.6.85
 Architecture: iphoneos-arm
 Maintainer: HoBang Developer
 Installed-Size: 1736
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
 Filename: debs/HoBang_iOS_Rootful_Sileo.deb
-Size: 513158
-MD5sum: b13223ca3301089cda525a5ca59fcd54
-SHA1: de10fb3c056b099a274b39c2b06b7651798dbd53
-SHA256: a84981deefae60301b893bd5a4b3ecf59d8c9c2431509d56585276dddd5035f4
+Size: 514614
+MD5sum: 3ee6cfab60eb48cddd4cc5d3ab0e2440
+SHA1: 78320e11477c01704e2e2f56b8b811b0186fcd0f
+SHA256: be1d89e37f3f7dc43399bf5d4e976c87b358e2ecc18b31e896a3d1fdac10e09b
 Section: Tweaks
-Description: HoBang CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 6 kieu chia man hinh + Setup gan nhat, man hinh chao HoBang, GPS toc do, Ngủ sau tiet kiem pin va che do LITE cho may RAM 2GB.
+Description: HoBang CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 10 kieu chia man hinh + Setup gan nhat, thu nho man hinh tranh nut dieu hoa xe, GPS toc do, Tu ghim do xe, Ngu sau tiet kiem pin va che do LITE cho may RAM 2GB.
 Tag: compatible_min::ios13.0, compatible_max::ios18.9
 Author: HoBang Developer
 Icon: https://bangholam.github.io/HoBang-Carplay-AndroiAuto/CydiaIcon.png
@@ -18,18 +18,18 @@ Name: HoBang
 Sileodepiction: https://bangholam.github.io/HoBang-Carplay-AndroiAuto/depictions/com.hobang.carplay.json
 
 Package: com.hobang.carplay
-Version: 1.6.83
+Version: 1.6.85
 Architecture: iphoneos-arm64
 Maintainer: HoBang Developer
 Installed-Size: 1736
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
 Filename: debs/HoBang_iOS_Rootless_Sileo.deb
-Size: 509232
-MD5sum: 1a4299f3805fc78966a315331a36105f
-SHA1: 6bf8b6baf24f0a0ce0d00886135d6f1b7e975a58
-SHA256: adb68d9a40c3ed09f0cd219f17192cb5500c36c14cfa25351ec8aee239520573
+Size: 510972
+MD5sum: 5556ccecb91ee8ba2aba124bc57c88b2
+SHA1: ae7aa16c8af0ef2560c586dcdb4962354719a315
+SHA256: ce94c1c446b736e6fdf2a4b2a5cd22771d470b6fa86c8bda0de0f09c476e625a
 Section: Tweaks
-Description: HoBang CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 6 kieu chia man hinh + Setup gan nhat, man hinh chao HoBang, GPS toc do, Ngủ sau tiet kiem pin va che do LITE cho may RAM 2GB.
+Description: HoBang CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 10 kieu chia man hinh + Setup gan nhat, thu nho man hinh tranh nut dieu hoa xe, GPS toc do, Tu ghim do xe, Ngu sau tiet kiem pin va che do LITE cho may RAM 2GB.
 Tag: compatible_min::ios13.0, compatible_max::ios18.9
 Author: HoBang Developer
 Icon: https://bangholam.github.io/HoBang-Carplay-AndroiAuto/CydiaIcon.png

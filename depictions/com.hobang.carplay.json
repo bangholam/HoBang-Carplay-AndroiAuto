@@ -9,11 +9,11 @@
       "views": [
         {
           "class": "DepictionHeaderView",
-          "title": "HoBang CarPlay v1.6.83"
+          "title": "HoBang CarPlay v1.6.85"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Ứng dụng chia màn hình CarPlay siêu nhẹ trên màn hình zin ô tô dành cho iPhone đã Jailbreak (biên dịch chuẩn Apple Xcode arm64e New PAC ABI).\n\n- Mở mọi ứng dụng trên iPhone (YouTube, Google Maps, Vietmap, Zalo, Spotify...) lên màn hình CarPlay.\n- 6 kiểu chia màn hình chuẩn gọn gàng + kéo tự do vách ngăn + Setup chia màn hình gần nhất (1 chạm).\n- Màn hình khởi động **HoBang**, cụm đồng hồ tốc độ GPS, nút Siri, điều khiển nhạc, tự ghim vị trí đỗ xe.\n- Hỗ trợ đầy đủ Cài đặt iOS → HoBang và tự động cập nhật qua Sileo."
+          "markdown": "Ứng dụng chia màn hình CarPlay siêu nhẹ trên màn hình zin ô tô dành cho iPhone đã Jailbreak (arm64 & arm64e New PAC ABI).\n\n- Mở mọi ứng dụng trên iPhone (YouTube, Google Maps, Vietmap, Zalo, Spotify...) lên màn hình CarPlay.\n- 10 kiểu chia màn hình (kèm PiP 4 góc, 3 cột ngang, 2+1) + kéo tự do vách ngăn + Setup chia màn hình gần nhất (1 chạm).\n- Tùy chỉnh thu nhỏ màn hình 4 cạnh (bật/tắt + nút +/- và thanh trượt) để tránh thanh điều hòa / nút cứng trên xe zin.\n- Màn hình khởi động **HoBang**, cụm đồng hồ tốc độ GPS, nút Siri, điều khiển nhạc, tự ghim vị trí đỗ xe."
         }
       ]
     },
@@ -23,11 +23,11 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "v1.6.83"
+          "title": "v1.6.85"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Biên dịch trực tiếp bằng Apple Xcode trên macOS (chuẩn arm64e New PAC ABI 0x80000002 cho iPhone XS/11/12/13/14 iOS 15–18 Dopamine).\n- Đóng gói đầy đủ PreferenceLoader (hiện mục HoBang trong Cài đặt iOS).\n- Đồng bộ bộ hook CRCarPlayAppPolicyEvaluator chuẩn CarBridge."
+          "markdown": "- Biên dịch với LLVM Clang 21 (chuẩn arm64e ObjC PAC DA 0x80000002 cho Rootless iOS 15–18 & arm64 iOS 13–14 Rootful).\n- Sửa tương thích icon iOS 13, bảo vệ kích thước dialog trên màn hình thu nhỏ, khôi phục JSON an toàn và tối ưu chọn lại scene.\n- Đóng gói đầy đủ PreferenceLoader (hiện mục HoBang trong Cài đặt iOS)."
         }
       ]
     }
