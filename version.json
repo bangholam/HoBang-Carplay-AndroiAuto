@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "1.6.50",
+  "versionCode": 202,
+  "versionName": "1.6.52",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "fix(ios,android): harden iOS 13-18 orientation state, FBScene guard, and shrunk auto-hide dock clipping (#22) ",
-  "updatedAt": "2026-12-26 07:38 UTC"
+  "notes": "feat(ios,android): add keepNativeAppLayout setting to toggle native stretch-to-fill vs 1:1 pane reflow (#24) ",
+  "updatedAt": "2026-12-26 13:01 UTC"
 }
