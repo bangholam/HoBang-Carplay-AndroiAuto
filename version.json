@@ -1,7 +1,7 @@
 {
-  "versionCode": 198,
-  "versionName": "1.6.48",
+  "versionCode": 200,
+  "versionName": "1.6.50",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "Merge pull request #20 from bangholam/fix/audit-pass2-edge-cases ",
-  "updatedAt": "2026-12-25 16:16 UTC"
+  "notes": "fix(ios,android): harden iOS 13-18 orientation state, FBScene guard, and shrunk auto-hide dock clipping (#22) ",
+  "updatedAt": "2026-12-26 07:38 UTC"
 }
