@@ -1,7 +1,7 @@
 {
-  "versionCode": 206,
-  "versionName": "1.6.56",
+  "versionCode": 210,
+  "versionName": "1.6.60",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "feat(ios,android): universal Bug Report & Diagnostics Export Center (individual or combined files) (#30) ",
-  "updatedAt": "2026-12-27 10:04 UTC"
+  "notes": "fix(ios,android): self-audit diagnostics layout, ClipData share, logcat & CI lintDebug (#31) ",
+  "updatedAt": "2026-12-27 10:36 UTC"
 }
