@@ -1,7 +1,7 @@
 {
-  "versionCode": 202,
-  "versionName": "1.6.52",
+  "versionCode": 206,
+  "versionName": "1.6.56",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "feat(ios,android): add keepNativeAppLayout setting to toggle native stretch-to-fill vs 1:1 pane reflow (#24) ",
-  "updatedAt": "2026-12-26 13:01 UTC"
+  "notes": "feat(ios,android): universal Bug Report & Diagnostics Export Center (individual or combined files) (#30) ",
+  "updatedAt": "2026-12-27 10:04 UTC"
 }
