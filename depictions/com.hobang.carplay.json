@@ -9,7 +9,7 @@
       "views": [
         {
           "class": "DepictionHeaderView",
-          "title": "HoBang CarPlay v1.6.128"
+          "title": "HoBang CarPlay v1.6.130"
         },
         {
           "class": "DepictionMarkdownView",
@@ -23,11 +23,11 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "v1.6.128"
+          "title": "v1.6.130"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Biên dịch với LLVM Clang 21 (chuẩn arm64e ObjC PAC DA 0x80000002 cho Rootless iOS 15–18 & arm64 iOS 13–14 Rootful).\n- Sửa tương thích icon iOS 13, bảo vệ kích thước dialog trên màn hình thu nhỏ, khôi phục JSON an toàn và tối ưu chọn lại scene.\n- Đóng gói đầy đủ PreferenceLoader (hiện mục HoBang trong Cài đặt iOS)."
+          "markdown": "- Biên dịch với LLVM Clang 21 (chuẩn arm64e ObjC PAC DA 0x80000002 cho Rootless iOS 15–18 & arm64 iOS 13–14 Rootful).\n- Tối ưu hiển thị full 100% ô chia màn hình (iOS 13–18), bàn phím nổi không bị khuyết trên ô chia và lọc chỉ hiển thị ứng dụng đã tải.\n- Hỗ trợ banner thông báo nổi trên CarPlay, định tuyến âm thanh cuộc gọi đến & gọi đi (Zalo/Messenger) ra loa xe/loa ngoài và mở khóa giọng nói Vietmap.\n- Gia cố ổn định RAM trên máy 2GB (chống crash/Safe Mode, chống kẹt scene & tối ưu tiết kiệm pin)."
         }
       ]
     }
