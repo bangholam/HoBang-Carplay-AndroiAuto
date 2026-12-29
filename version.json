@@ -1,7 +1,7 @@
 {
-  "versionCode": 212,
-  "versionName": "1.6.62",
+  "versionCode": 214,
+  "versionName": "1.6.64",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "fix(ios,android,ci): comprehensive pre-release stability, crash, safety & packaging fixes (#37)",
-  "updatedAt": "2026-12-29 07:51 UTC"
+  "notes": "fix(ci,pages,android): preserve dual-platform release notes, show iOS version on portal & fix local adb.exe check (#38)",
+  "updatedAt": "2026-12-29 08:19 UTC"
 }

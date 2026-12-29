@@ -111,7 +111,7 @@
         <a class="btn btn-blue" href="https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang_iOS_Rootless_Sileo.deb">Tải .deb Rootless (iOS 15–18)</a>
         <a class="btn btn-dark" href="https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang_iOS_Rootful_Sileo.deb">Tải .deb Rootful (iOS 13–14)</a>
       </div>
-      <div class="meta">Nguồn Sileo Repo: <strong>https://bangholam.github.io/HoBang-Carplay-AndroiAuto/</strong></div>
+      <div class="meta" id="ios-meta">Nguồn Sileo Repo: <strong>https://bangholam.github.io/HoBang-Carplay-AndroiAuto/</strong></div>
     </div>
 
     <footer>
@@ -130,6 +130,20 @@
       .catch(() => {
         document.getElementById('android-meta').textContent = 'Phiên bản mới nhất luôn có tại GitHub Releases.';
       });
+    fetch('Release?t=' + Date.now())
+      .then(r => r.ok ? r.text() : null)
+      .then(txt => {
+        if (!txt) return;
+        const m = txt.match(/^Version:\s*(.+)$/m);
+        if (!m) return;
+        const el = document.getElementById('ios-meta');
+        el.textContent = '';
+        el.appendChild(document.createTextNode('Bản mới nhất: v' + m[1].trim() + ' (Sileo Rootless & Rootful) • Nguồn Sileo Repo: '));
+        const strong = document.createElement('strong');
+        strong.textContent = 'https://bangholam.github.io/HoBang-Carplay-AndroiAuto/';
+        el.appendChild(strong);
+      })
+      .catch(() => {});
   </script>
 </body>
 </html>
