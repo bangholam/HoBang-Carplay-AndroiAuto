@@ -1,14 +1,14 @@
 Package: com.hobang.carplay
-Version: 1.6.150
+Version: 1.6.152
 Architecture: iphoneos-arm
 Maintainer: HoBang Developer
-Installed-Size: 2244
+Installed-Size: 2276
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
 Filename: debs/HoBang_iOS_Rootful_Sileo.deb
-Size: 625786
-MD5sum: 5257bc5bb192591cd2e7bf4f24647bb2
-SHA1: 7c306b67680c50ee4be2d48f5f76fb3615094789
-SHA256: b14e9f7f445aa74d352023b6d5116a0a5a775cc38383364b8edccdb7b2317aee
+Size: 633686
+MD5sum: 8ca224b5a1608e9c465693e92c7e0ce2
+SHA1: d0d39ecd6d86824e5813e45dcc4a20b732735a6e
+SHA256: 2e716dcbb8ea31d024f6418f68464942b8e754547c3be1513e4dcf4b1aaa7b63
 Section: Tweaks
 Description: HoBang CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 10 kieu chia man hinh + Setup gan nhat, thu nho man hinh tranh nut dieu hoa xe, GPS toc do, Tu ghim do xe, Ngu sau tiet kiem pin va che do LITE cho may RAM 2GB.
 Tag: compatible_min::ios13.0, compatible_max::ios18.9
@@ -18,16 +18,16 @@ Name: HoBang
 Sileodepiction: https://bangholam.github.io/HoBang-Carplay-AndroiAuto/depictions/com.hobang.carplay.json
 
 Package: com.hobang.carplay
-Version: 1.6.150
+Version: 1.6.152
 Architecture: iphoneos-arm64
 Maintainer: HoBang Developer
 Installed-Size: 2244
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
 Filename: debs/HoBang_iOS_Rootless_Sileo.deb
-Size: 623224
-MD5sum: 5b2493026abb6d3a7862bfdbb78b5bd0
-SHA1: 73a5bb459c6b24ae25b5956ae4d247cc52524345
-SHA256: 61dca1ed29ad20a434b87f2deeb3939b99bc2850a9bba86f1c70d43c17a26982
+Size: 631736
+MD5sum: 7be61cd0527d97a74a9d54e91251048b
+SHA1: 12357dcf5f44104f0044cb514b683420ebc682d7
+SHA256: 9c6afaac9c8ef8cd04ac7079bbf2fdc901c15f4a9362127e4bd56417ff950ec6
 Section: Tweaks
 Description: HoBang CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 10 kieu chia man hinh + Setup gan nhat, thu nho man hinh tranh nut dieu hoa xe, GPS toc do, Tu ghim do xe, Ngu sau tiet kiem pin va che do LITE cho may RAM 2GB.
 Tag: compatible_min::ios13.0, compatible_max::ios18.9
