@@ -1,7 +1,7 @@
 {
-  "versionCode": 220,
-  "versionName": "1.6.70",
+  "versionCode": 221,
+  "versionName": "1.6.71",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "fix(ci,ios,android): add Android lintDebug CI check & polish split-screen PiP/header responsiveness (#40)",
-  "updatedAt": "2026-12-30 01:23 UTC"
+  "notes": "fix(ios): clear per-app autoBrokenFormApps entry when switching override back to Auto (#47)",
+  "updatedAt": "2026-12-30 17:48 UTC"
 }
