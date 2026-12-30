@@ -1,7 +1,7 @@
 {
-  "versionCode": 216,
-  "versionName": "1.6.66",
+  "versionCode": 220,
+  "versionName": "1.6.70",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "fix(ios,android): optimize split-screen app scaling, edge touch zones, light-mode legibility & PiP overlay (#39)",
-  "updatedAt": "2026-12-29 10:19 UTC"
+  "notes": "fix(ci,ios,android): add Android lintDebug CI check & polish split-screen PiP/header responsiveness (#40)",
+  "updatedAt": "2026-12-30 01:23 UTC"
 }
