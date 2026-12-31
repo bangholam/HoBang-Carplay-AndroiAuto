@@ -1,14 +1,14 @@
 Package: com.hobang.carplay
-Version: 1.6.178
+Version: 1.6.180
 Architecture: iphoneos-arm
 Maintainer: HoBang Developer
 Installed-Size: 2524
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
 Filename: debs/HoBang_iOS_Rootful_Sileo.deb
-Size: 692364
-MD5sum: 3f2e1bc9d4ec2d1492bd35a2264bea05
-SHA1: 5a3928ee4cb6d836dc8c803d0c8a0d61ace27b39
-SHA256: 039cca61edce513d054c3d43eb372bf93fa05cdac7764139cdd5341cba516f55
+Size: 692316
+MD5sum: 06d073e0e2f5ed10bae721a0e9cdce9e
+SHA1: 204b5a630400cae5bf99d32f05fdd96b2507e2b9
+SHA256: faa2197b264f584ad57c274f12cc239cc0548bd0a0aef8646847d6b31a29191b
 Section: Tweaks
 Description: HoBang CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 10 kieu chia man hinh + Setup gan nhat, thu nho man hinh tranh nut dieu hoa xe, GPS toc do, Tu ghim do xe, Ngu sau tiet kiem pin va che do LITE cho may RAM 2GB.
 Tag: compatible_min::ios13.0, compatible_max::ios18.9
@@ -18,16 +18,16 @@ Name: HoBang
 Sileodepiction: https://bangholam.github.io/HoBang-Carplay-AndroiAuto/depictions/com.hobang.carplay.json
 
 Package: com.hobang.carplay
-Version: 1.6.178
+Version: 1.6.180
 Architecture: iphoneos-arm64
 Maintainer: HoBang Developer
 Installed-Size: 2540
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit, preferenceloader
 Filename: debs/HoBang_iOS_Rootless_Sileo.deb
-Size: 689740
-MD5sum: f9e2c18bf9bdd16c05c313dceee2edf7
-SHA1: 62e019c2ad74f6c17e92a12f2617876ed5ff3a48
-SHA256: d67118bfa8b539e8819fe1dc03768d937a1e286c8ce417e76a5a75efec537887
+Size: 690112
+MD5sum: 59771d715fd94fa7bd363712e27510e4
+SHA1: b1770416235541f3bbb4246e0ba49b4de53df4fa
+SHA256: 328ecc9e9a7236a02370c246c10a884ba663d6dde44b3aea97c782a60a647b6d
 Section: Tweaks
 Description: HoBang CarPlay Cockpit sieu nhe cho iOS Jailbreak (Sileo). Ho tro chay ung dung iPhone tren man hinh zin CarPlay, 10 kieu chia man hinh + Setup gan nhat, thu nho man hinh tranh nut dieu hoa xe, GPS toc do, Tu ghim do xe, Ngu sau tiet kiem pin va che do LITE cho may RAM 2GB.
 Tag: compatible_min::ios13.0, compatible_max::ios18.9
