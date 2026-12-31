@@ -1,7 +1,7 @@
 {
-  "versionCode": 221,
-  "versionName": "1.6.71",
+  "versionCode": 224,
+  "versionName": "1.6.74",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "fix(ios): clear per-app autoBrokenFormApps entry when switching override back to Auto (#47)",
-  "updatedAt": "2026-12-30 17:48 UTC"
+  "notes": "feat(ios,android): Group 1 UX - fast splash, car headlight theme, Night Dim overlay & Car-Safe Dock (#50)",
+  "updatedAt": "2026-12-31 01:32 UTC"
 }
