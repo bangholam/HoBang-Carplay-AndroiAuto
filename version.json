@@ -1,7 +1,7 @@
 {
-  "versionCode": 226,
-  "versionName": "1.6.76",
+  "versionCode": 228,
+  "versionName": "1.6.78",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "feat(ios,android): Group 2 - 1-tap driving presets, GPS speed limit alert, full mini media bar & smart garage parking pin (#51)",
-  "updatedAt": "2026-12-31 01:52 UTC"
+  "notes": "feat(ios,android): Group 3 - pinned favorite apps & category filters, 3-step onboarding wizard, rotary focus & updated docs (#52)",
+  "updatedAt": "2026-12-31 02:03 UTC"
 }
