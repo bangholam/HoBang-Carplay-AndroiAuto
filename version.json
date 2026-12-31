@@ -1,7 +1,7 @@
 {
-  "versionCode": 233,
-  "versionName": "1.6.83",
+  "versionCode": 235,
+  "versionName": "1.6.85",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "fix(ios,android): restore full app touch interaction via touch-safe Way-3 Night Dim (#55)",
-  "updatedAt": "2026-12-31 07:09 UTC"
+  "notes": "fix(ios,android): make splash screen opaque, centered & fixed at 4s (#58)",
+  "updatedAt": "2026-12-31 11:43 UTC"
 }
