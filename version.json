@@ -1,7 +1,7 @@
 {
-  "versionCode": 237,
-  "versionName": "1.6.87",
+  "versionCode": 239,
+  "versionName": "1.6.89",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "feat(ios,android): force-close inactive apps to keep only active pane apps running (#60)",
-  "updatedAt": "2027-01-02 10:39 UTC"
+  "notes": "fix(ios,android): harden active-only RAM cleanup on mid-launch switch, resume & memory pressure (#61)",
+  "updatedAt": "2027-01-02 11:29 UTC"
 }
