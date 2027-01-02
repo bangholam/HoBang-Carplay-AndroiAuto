@@ -1,7 +1,7 @@
 {
-  "versionCode": 235,
-  "versionName": "1.6.85",
+  "versionCode": 237,
+  "versionName": "1.6.87",
   "apkUrl": "https://github.com/bangholam/HoBang-Carplay-AndroiAuto/releases/latest/download/HoBang.apk",
-  "notes": "fix(ios,android): make splash screen opaque, centered & fixed at 4s (#58)",
-  "updatedAt": "2026-12-31 11:43 UTC"
+  "notes": "feat(ios,android): force-close inactive apps to keep only active pane apps running (#60)",
+  "updatedAt": "2027-01-02 10:39 UTC"
 }
